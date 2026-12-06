@@ -148,7 +148,7 @@ baleful ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■
 	
 </details>
 <details>
-  <summary>Est.Collectibles counts ( pony town ) </summary> 
+  <summary>Est.Collectibles ( pony town ) </summary> 
 {<br /> 
 		&emsp;Current status: Restricted_Use <br /> 
 		&emsp;Clovers: 108.000 +<br /> 
